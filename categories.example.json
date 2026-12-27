@@ -1,0 +1,82 @@
+{
+  "外食・デリバリー・カフェ": [
+    "UBER *EATS",
+    "UBER EATS",
+    "DELIVEROO",
+    "MCDONALD",
+    "BURGER KING",
+    "KFC",
+    "SUBWAY",
+    "STARBUCKS",
+    "COSTA COFFEE",
+    "PIZZA HUT",
+    "DOMINO"
+  ],
+  "サブスク・通信・生活費": [
+    "UBER *ONE",
+    "NETFLIX",
+    "SPOTIFY",
+    "GOOGLE PLAY",
+    "APPLE.COM/BILL",
+    "VODAFONE"
+  ],
+  "寮費": [
+    "STUDENT ACCOMMODATION",
+    "STUDENT HOUSING"
+  ],
+  "宿泊": [
+    "BOOKING.COM",
+    "AIRBNB",
+    "AGODA",
+    "EXPEDIA",
+    "HOSTELWORLD",
+    "HILTON",
+    "MARRIOTT",
+    "IBIS"
+  ],
+  "航空・長距離移動": [
+    "RYANAIR",
+    "EASYJET",
+    "LUFTHANSA",
+    "BRITISH AIRWAYS",
+    "KLM",
+    "FLIXBUS",
+    "EUROSTAR"
+  ],
+  "電車・バス・現地交通": [
+    "TRAINLINE",
+    "UBER",
+    "BOLT",
+    "LYFT"
+  ],
+  "旅行予約・荷物預かり": [
+    "TRIP.COM",
+    "STASHER"
+  ],
+  "観光・体験": [
+    "GETYOURGUIDE",
+    "KLOOK",
+    "TIQETS",
+    "VIATOR",
+    "MUSEUM"
+  ],
+  "スーパー・食料品": [
+    "TESCO",
+    "ALDI",
+    "LIDL",
+    "CARREFOUR",
+    "SPAR",
+    "WALMART"
+  ],
+  "日用品・ショッピング": [
+    "AMAZON",
+    "AMZNMKTPLACE",
+    "AMZN MARKETPLACE",
+    "IKEA",
+    "H&M",
+    "ZARA",
+    "UNIQLO",
+    "PRIMARK"
+  ],
+  "その他": []
+}

@@ -1,0 +1,26 @@
+# 個人の明細・設定（公開しない）
+*.pdf
+*.csv
+*.xls
+*.xlsx
+categories.json
+trips.json
+settings.json
+excluded.json
+manual_expenses.json
+deleted.json
+category_edits.json
+view_state.json
+*.json.tmp
+.streamlit/secrets.toml
+
+# 手元のバックアップ
+backups/
+app_backup_*.py
+categories_backup_*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
